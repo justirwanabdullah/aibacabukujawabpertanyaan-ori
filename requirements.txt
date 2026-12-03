@@ -1,0 +1,8 @@
+streamlit
+sentence-transformers
+transformers
+torch
+faiss-cpu
+pypdf
+docx2txt
+accelerate
